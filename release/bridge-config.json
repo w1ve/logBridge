@@ -1,0 +1,19 @@
+{
+  "N3FjpHost": "localhost",
+  "N3FjpPort": 1100,
+  "N1MmHost": "localhost",
+  "N1MmBroadcastPort": 12060,
+  "ChatServerPort": 7300,
+  "WebServerPort": 8080,
+  "ReconnectIntervalSeconds": 5,
+  "ContestConfigFile": "contest.json",
+  "N1MmBroadcastDestinations": [
+    "127.0.0.1"
+  ],
+  "N1MmInboundPort": 52001,
+  "DisplayLogLevel": "Informational",
+  "WebChatDiscoveryPort": 7310,
+  "MyCall": "YOURCALL",
+  "StationName": "YOURSTATION",
+  "SentExchange": ""
+}

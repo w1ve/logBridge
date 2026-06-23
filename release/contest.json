@@ -1,0 +1,48 @@
+{
+  "ContestName": "ARRL Field Day",
+  "ExchangeFields": ["class", "section"],
+  "DuplicateKeyFields": ["callsign", "band", "mode"],
+  "Bands": {
+    "160M": {
+      "Name": "160M",
+      "LowerFreqMhz": 1.8,
+      "UpperFreqMhz": 2.0
+    },
+    "80M": {
+      "Name": "80M",
+      "LowerFreqMhz": 3.5,
+      "UpperFreqMhz": 4.0
+    },
+    "40M": {
+      "Name": "40M",
+      "LowerFreqMhz": 7.0,
+      "UpperFreqMhz": 7.3
+    },
+    "20M": {
+      "Name": "20M",
+      "LowerFreqMhz": 14.0,
+      "UpperFreqMhz": 14.35
+    },
+    "15M": {
+      "Name": "15M",
+      "LowerFreqMhz": 21.0,
+      "UpperFreqMhz": 21.45
+    },
+    "10M": {
+      "Name": "10M",
+      "LowerFreqMhz": 28.0,
+      "UpperFreqMhz": 29.7
+    },
+    "6M": {
+      "Name": "6M",
+      "LowerFreqMhz": 50.0,
+      "UpperFreqMhz": 54.0
+    },
+    "2M": {
+      "Name": "2M",
+      "LowerFreqMhz": 144.0,
+      "UpperFreqMhz": 148.0
+    }
+  },
+  "Modes": ["SSB", "CW", "DIG"]
+}

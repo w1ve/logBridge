@@ -1,0 +1,4 @@
+# Track large binaries with Git LFS
+release/LogBridge.exe filter=lfs diff=lfs merge=lfs -text
+*.ico binary
+*.png binary

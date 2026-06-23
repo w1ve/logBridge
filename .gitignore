@@ -1,0 +1,28 @@
+# .NET build output
+bin/
+bin3/
+bin4/
+obj/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# NuGet
+packages/
+
+# Publish output (except release)
+publish/
+
+# Runtime files
+*.log
+n1mm_diag.txt
+n3fjp_send_diag.txt
+n1mm_tcp_diag.txt
+build_output.txt
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
